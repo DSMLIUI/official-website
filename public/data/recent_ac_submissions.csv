@@ -229,6 +229,7 @@ coin-change-ii,2025-11-04 23:05:03,python3,Accepted,187 ms,17.8 MB,madhavan02,18
 combinations,2026-02-09 23:30:03,python3,Accepted,79 ms,61.4 MB,madhavan02,,,
 container-with-most-water,2025-11-07 20:58:13,python3,Accepted,35 ms,28.4 MB,madhavan02,35.0,28.4,63.4
 contains-duplicate,2026-01-11 10:05:25,python3,Accepted,12 ms,32.4 MB,madhavan02,,,
+count-negative-numbers-in-a-sorted-matrix,2026-12-02 20:36:27,python3,Accepted,0 ms,20.4 MB,madhavan02,,,
 count-square-submatrices-with-all-ones,2026-06-04 18:45:26,python3,Accepted,55 ms,22.3 MB,madhavan02,,,
 counting-bits,2026-06-15 14:06:06,python3,Accepted,3 ms,20.2 MB,madhavan02,,,
 course-schedule,2026-03-16 23:52:42,python3,Accepted,0 ms,21.1 MB,madhavan02,,,
