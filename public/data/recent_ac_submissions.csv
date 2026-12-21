@@ -52,6 +52,8 @@ find-the-score-difference-in-a-game,2026-02-22 02:47:41,cpp,Accepted,0 ms,41 MB,
 find-the-xor-of-numbers-which-appear-twice,2026-01-24 18:32:02,cpp,Accepted,0 ms,27.6 MB,Jagath_kumar_reddy_k,,,
 first-element-with-unique-frequency,2026-02-15 02:43:27,cpp,Accepted,170 ms,297.4 MB,Jagath_kumar_reddy_k,,,
 first-matching-character-from-both-ends,2026-03-29 02:31:53,cpp,Accepted,0 ms,9 MB,Jagath_kumar_reddy_k,,,
+first-missing-positive,2026-12-21 20:20:07,cpp,Accepted,2 ms,78.1 MB,Jagath_kumar_reddy_k,,,
+game-of-life,2026-12-21 20:02:06,cpp,Accepted,0 ms,9.5 MB,Jagath_kumar_reddy_k,,,
 gas-station,2026-01-08 17:56:17,cpp,Accepted,0 ms,109.8 MB,Jagath_kumar_reddy_k,,,
 generate-parentheses,2026-01-05 17:03:51,cpp,Accepted,0 ms,12.9 MB,Jagath_kumar_reddy_k,,,
 group-anagrams,2026-01-04 20:50:03,cpp,Accepted,15 ms,25 MB,Jagath_kumar_reddy_k,,,
@@ -123,6 +125,7 @@ palindrome-partitioning,2026-01-06 18:23:18,cpp,Accepted,26 ms,53.5 MB,Jagath_ku
 palindromic-substrings,2025-08-24 17:26:47,cpp,Accepted,0 ms,8.7 MB,Jagath_kumar_reddy_k,0.0,8.7,8.7
 partition-labels,2026-01-19 18:21:50,cpp,Accepted,0 ms,9.2 MB,Jagath_kumar_reddy_k,,,
 password-strength,2026-05-24 02:50:41,cpp,Accepted,8 ms,17.5 MB,Jagath_kumar_reddy_k,,,
+perfect-squares,2026-12-20 23:16:29,cpp,Accepted,91 ms,13.4 MB,Jagath_kumar_reddy_k,,,
 permutations,2025-09-03 20:55:27,cpp,Accepted,0 ms,10.4 MB,Jagath_kumar_reddy_k,0.0,10.4,10.4
 product-of-array-except-self,2026-01-04 21:46:13,cpp,Accepted,0 ms,40.3 MB,Jagath_kumar_reddy_k,,,
 pythagorean-distance-nodes-in-a-tree,2026-01-25 16:41:21,cpp,Accepted,673 ms,468 MB,Jagath_kumar_reddy_k,,,
