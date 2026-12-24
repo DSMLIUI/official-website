@@ -3,6 +3,7 @@ titleSlug,timestamp,lang,statusDisplay,runtime,memory,id,runtime_val,memory_val,
 add-binary,2026-02-16 20:29:20,cpp,Accepted,79 ms,48.5 MB,Jagath_kumar_reddy_k,,,
 add-two-numbers,2026-02-19 04:43:16,cpp,Accepted,0 ms,77.2 MB,Jagath_kumar_reddy_k,,,
 balanced-binary-tree,2026-02-28 20:38:23,cpp,Accepted,0 ms,23.1 MB,Jagath_kumar_reddy_k,,,
+basic-calculator-ii,2026-12-24 02:39:08,cpp,Accepted,3 ms,11.9 MB,Jagath_kumar_reddy_k,,,
 best-time-to-buy-and-sell-stock,2026-03-18 01:48:45,cpp,Accepted,0 ms,97.4 MB,Jagath_kumar_reddy_k,,,
 best-time-to-buy-and-sell-stock-with-cooldown,2025-10-18 04:06:25,cpp,Accepted,0 ms,15 MB,Jagath_kumar_reddy_k,0.0,15.0,15.0
 binary-tree-level-order-traversal,2026-03-02 17:35:28,cpp,Accepted,0 ms,16.8 MB,Jagath_kumar_reddy_k,,,
